@@ -3,7 +3,7 @@
 An n8n workflow that reads new PDF invoices from Google Drive, logs the details in Google Sheets and emails the billing team.
 
 ## Demo
-(drag your video here)
+https://github.com/user-attachments/assets/a9583dfb-30d2-4cc5-855d-d16895b80f9d
 
 ## Step by step
 
